@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>For My Love ❤️</title>
+
+<style>
+body{
+    font-family: Arial;
+    background: linear-gradient(#ffe6f0,#fff);
+    text-align: center;
+    padding: 20px;
+}
+.card{
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 900px;
+    margin: auto;
+    box-shadow: 0 0 20px rgba(0,0,0,.15);
+}
+button{
+    background: #ff4d88;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 12px;
+    color: white;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+}
+.hidden{display:none;}
+.timer{font-size:26px;color:red;}
+.black{background:black;color:white;}
+.letter{
+    text-align:right;
+    white-space:pre-wrap;
+    line-height:2;
+}
+img{width:200px;}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="card" id="p1">
+<img src="https://i.imgur.com/0y8Ftya.png"><br>
+<h2>ياهلا باحلى بنية بالدنيا كلها ، دويدني الحلوة</h2>
+<p>صُنِعَ بواسطة المخلص لكِ محمد</p>
+<button onclick="show('p2')">التالي</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="card hidden" id="p2">
+<p>يرجى الاجابة بكامل الصراحة</p>
+<h3>تحبيني؟ 😉</h3>
+<button onclick="show('dignity')">اي احبك هواي ❤️</button>
+<button onclick="wrong()">لا ما احبك 😛</button>
+</div>
+
+<!-- WRONG -->
+<div class="card hidden" id="wrong">
+<h3>هههههااااييي عبالج ما ادري تختارين هاي</h3>
+<p>ابلعي ماكو صفحة ثانية</p>
+<div class="timer" id="wt">5</div>
+</div>
+
+<!-- DIGNITY -->
+<div class="card hidden" id="dignity">
+<h3>اختبار الكرامة</h3>
+<p>هل ترين نفسك فتاة قوية مستقلة لا تقع بالحب بسهولة؟</p>
+<button onclick="dignityYes()">نعم</button>
+<button onclick="dignityNo()">لا</button>
+</div>
+
+<!-- JEALOUS -->
+<div class="card hidden" id="jealous">
+<h3>تبقى 10 ثواني قبل أن أسمي بنت ثانية في حياتي…</h3>
+<div class="timer" id="jt">10</div>
+</div>
+
+<!-- LIE -->
+<div class="card hidden" id="lie">
+<button onclick="lieAlert()">اضغطي هنا لو تحسين إنك مو مهتمة أبدًا</button>
+<br><br>
+<button onclick="show('care')">التالي</button>
+</div>
+
+<!-- CARE -->
+<div class="card hidden" id="care">
+<h3>لما أتأخر بالرد وتكولين لبستني، أنتِ:</h3>
+<button onclick="show('deleteAsk')">يهمني</button>
+<button onclick="fail()">ولا يهمني ×2</button>
+<button onclick="fail()">ولا يهمني ×3</button>
+<button onclick="fail()">ولا يهمني ×4</button>
+</div>
+
+<!-- DELETE ASK -->
+<div class="card hidden black" id="deleteAsk">
+<h3>هل تريدين حذف محمد من حياتك بشكل نهائي؟</h3>
+<button onclick="deleteYes()">نعم</button>
+<button onclick="deleteNo()">لا</button>
+</div>
+
+<!-- IQ -->
+<div class="card hidden" id="iq">
+<h3>لو اختفى محمد فجأة، أول ردّة فعل الج:</h3>
+<button onclick="cold()">عادي</button>
+<button onclick="cold()">أكمّل يومي</button>
+<button onclick="cold()">أضحك</button>
+<button onclick="show('seal')">اموتن وعلي شعندي غيره</button>
+</div>
+
+<!-- SEAL -->
+<div class="card hidden" id="seal">
+<h2>تم ختم قلبك بختم محمد الرسمي</h2>
+<p>
+أي محاولة للهروب مستقبلاً تعتبر عبثًا عاطفيًا  
+تعاقبين عليه بالحب الإجباري
+</p>
+<button onclick="confess()">اضغطي هنا لو تحسين انتِ قوية</button>
+</div>
+
+<!-- FINAL LETTER -->
+<div class="card hidden letter" id="finalLetter">
+أكتبكِ لا من غرفة،
+بل من آخر نقطةٍ في قلبي لم تَمَسَّها النجاة.
+الحرارة صفر…
+وأنا أرتديكِ كما يرتدي الجندي اسمه الأخير قبل المعركة،
+أشدّكِ على صدري،
+فأدفأ كما تدفأ الكنائس حين تتعب السماء وتُشعل الشموع.
+
+الساعة تقترب من الثانية عشرة،
+والسنة تركع لتغادر،
+وأنتِ الوحيدة التي لا تمرّ في طابور الزمن،
+أنتِ وحدكِ لا تموتين مع الشهور،
+ولا تشيخين مع العقارب،
+أنتِ الوقت حين يخلع ساعته ويصير نبضًا.
+
+أحبكِ…
+لا لأن الساعة قالت ذلك،
+ولا لأن الليلة تحتفل،
+بل لأنني منذ عرفتكِ
+لم أعد أعيش في تقويم،
+بل في قلب.
+
+سنةٌ تمضي…
+وسنةٌ تأتي…
+وأنتِ تعبرين بينهما كما تعبر الملكات فوق التاريخ،
+تبدئين الأعوام ولا ينتهين بكِ،
+وتجلسين على عروش الأيام
+كأنها خُلقت لأجلك وحدك.
+
+لا أطلب من الله ذهبًا،
+ولا قلاعًا،
+ولا نعيمًا يُعدّ بالأرقام،
+أطلبه فقط أن يُبقيني في مملكتك،
+وأن يُبقِيكِ ملكتي الوحيدة
+في وطنٍ اسمه حياتي.
+
+أنا جانبكِ الثابت،
+كتفكِ حين يميل العالم،
+ضلَعكِ الذي يحمي قلبك،
+ضحكتكِ حين تُرهقكِ الدموع،
+ملجؤكِ حين تتعب الطرق،
+وأمانكِ حين تخون الجهات.
+
+إن قال لكِ العالم إنكِ لا شيء،
+تذكّري أنكِ كل شيء في صدري.
+إن امتلأتِ بالعيوب،
+أنا امتلأت بكِ.
+إن أداروا ظهورهم،
+أنا فتحتُ لكِ قلبي وطنًا.
+إن احتجتِ كتفًا للبكاء،
+أنا أملك اثنين
+وأهديكِ العمر بينهما.
+
+أحبكِ بمرّكِ وحلوكِ،
+بفوضاكِ ونظامكِ،
+بصمتكِ وضجيجكِ،
+أحبكِ كما تُحب الأشياء التي لا تتكرر،
+ولا تُشبه إلا نفسها.
+
+عيناكِ صباحي،
+وجهكِ مدينتي،
+مشيتكِ طريقي،
+أنا فصلكِ الخامس،
+ويومكِ الثامن،
+وساعتكِ الخامسة والعشرين،
+أنا الممكن حين يخذل،
+والمستحيل حين يرضخ،
+أنا منكِ، ولكِ،
+ولا تنتهي هذه العهود
+إلا إذا انتهيتُ.
+
+لغير عينيكِ لم يخفق هذا القلب،
+ولا احترق في نار الشوق،
+ولا عرف الغرام قبل أن تُشرقي.
+
+وفي الليلة الأخيرة من هذه السنة …
+أقولها بلا احتفال،
+وبلا زمن،
+وبلا شهود:
+
+أنا لكِ،
+كما لم يكن أحدٌ لأحد،
+وكما لن يكون أحدٌ بعدي لأحد.
+
+المُخلِص لكِ
+مُحمد
+</div>
+
+<script>
+function show(id){
+document.querySelectorAll('.card').forEach(c=>c.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+
+if(id==='jealous'){
+let t=10, el=document.getElementById('jt');
+let x=setInterval(()=>{
+t--;
+el.innerText=t;
+if(t<=0){
+clearInterval(x);
+alert("اشاقة، قابل عندي حياة بدونج اصلا");
+show('lie');
+}
+},1000);
+}
+}
+
+function wrong(){
+show('wrong');
+let t=5, el=document.getElementById('wt');
+let x=setInterval(()=>{
+t--;
+el.innerText=t;
+if(t<=0){
+clearInterval(x);
+show('p2');
+}
+},1000);
+}
+
+function dignityYes(){
+alert("تم تسجيلك رسمياً ضمن قائمة الفتيات اللواتي كذبن على أنفسهن بسبب محمد 😗");
+show('jealous');
+}
+
+function dignityNo(){
+alert("عفية تربيتي");
+show('jealous');
+}
+
+function lieAlert(){
+alert("تم اكتشاف تكي كارديا اثناء الضغط\nالجذب مامقبول ديربالج على روحج 😏\nعيدي المحاولة");
+}
+
+function fail(){
+alert("الكذبة جبيرة كلش… عيدي الاختبار");
+}
+
+function deleteYes(){
+alert("على كولتج عزة بعينج ، لا ياصلفة هي هاي هم دكة\nاني نظام تشغيل القلب متكدرين تحذفيني ابلعي");
+// تبقى بنفس الصفحة
+}
+
+function deleteNo(){
+alert("على كولتج وك الحمدلله اختاريتي تبقيني");
+show('iq');
+}
+
+function cold(){
+alert("برودتج ابرد من الاسكا ، عيدي الاختبار");
+}
+
+function confess(){
+alert("تمام صدك قوية بس مو اقوى من حبي الج");
+show('finalLetter');
+}
+</script>
+
+</body>
+</html>
